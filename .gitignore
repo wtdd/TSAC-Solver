@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+*.pt
+*.tmp
+*.partial
+Data/
+Results/
+DataGen/DATA_Inproved
+DataGen/nr_compare
+nicslu.lic
+queue.lock
+status.json
